@@ -30,7 +30,7 @@ Hər yeni AI agenti və ya modeli bu repozitoriyada kod yazmazdan, səhv düzəl
 6. `/docs/DECISIONS.md` (qəbul edilmiş texniki qərarlar — ADR qeydləri)
 7. `/docs/CHANGELOG.md` (layihənin mərhələlər üzrə tarixçəsi)
 
-Yalnız bu konteksti oxuduqdan sonra mövcud mənbə kodlarını yoxlayıb dəyişiklik planlayın.
+Yalnız bu konteksti oxuduqdan sonra onların tələbləri əsasında mövcud mənbə kodlarını yoxlayıb dəyişiklik planlayın.
 
 ---
 
