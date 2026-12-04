@@ -1,0 +1,296 @@
+<resources>
+    <string name="app_name">INJECSIA PRO</string>
+
+    <!-- Bottom navigation & top-level destinations -->
+    <string name="nav_audio">Audio</string>
+    <string name="nav_video">Video</string>
+    <string name="nav_editor">Montaj</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Top-level screen subtitles & descriptions -->
+    <string name="audio_subtitle">Audio Player Modulu</string>
+    <string name="audio_stage_badge">Mərhələ 0.1 • Təməl Struktur</string>
+    <string name="audio_shell_title">Audio Player Hazırlıq Mərkəzi</string>
+    <string name="audio_shell_desc">Bu bölmə lokal audio kitabxanası, oxutma növbəsi, fon xidməti və səs emalı arxitekturası üçün ayrılmış əsas mühitdir.</string>
+    <string name="audio_next_stage_note">Növbəti mərhələdə Media3 playback mühərriki, qovluq skanı və Now Playing interfeysi əlavə ediləcək.</string>
+
+    <string name="video_subtitle">Video Player Modulu</string>
+    <string name="video_stage_badge">Mərhələ 0.1 • Təməl Struktur</string>
+    <string name="video_shell_title">Video Player Bölməsi</string>
+    <string name="video_shell_desc">Video faylların tapılması, siyahılanması, nisbət və ekran istiqaməti nəzarəti ilə oynadılması üçün nəzərdə tutulmuş bölmə.</string>
+    <string name="video_next_stage_note">Video oynatma mühərriki və ekran idarəetməsi ayrıca mərhələdə hazırlanacaq.</string>
+
+    <string name="editor_subtitle">Audio / Video Montaj Modulu</string>
+    <string name="editor_stage_badge">Mərhələ 0.1 • Təməl Struktur</string>
+    <string name="editor_shell_title">Montaj və Vizualizasiya Studiyası</string>
+    <string name="editor_shell_desc">Audio-video montaj, zaman xətti əməliyyatları, vizualizasiya generasiyası və video ixracı üçün ayrıca iş sahəsi.</string>
+    <string name="editor_next_stage_note">Montaj alətləri və ixrac mexanizmləri texniki yoxlama ilə növbəti mərhələlərdə əlavə ediləcək.</string>
+
+    <!-- Settings Hub & 7 sub-sections -->
+    <string name="settings_subtitle">Konfiqurasiya və Məlumat</string>
+    <string name="settings_hub_caption">Yeddi əsas alt bölmə</string>
+    <string name="settings_back_cd">Geri qayıt</string>
+
+    <string name="settings_general_title">Ümumi</string>
+    <string name="settings_general_desc">Ümumi tətbiq davranışı, görünüş və bütün bölmələrə aid əsas parametrlər.</string>
+    <string name="settings_general_body">Ümumi tema, dil və tətbiq başlanğıc parametrləri sonrakı konfiqurasiya mərhələsində bu ekrana yerləşdiriləcək.</string>
+
+    <string name="settings_audio_title">Audio</string>
+    <string name="settings_audio_desc">Audio Player, çıxış marşrutları, kitabxana skanı və səs emalı parametrləri.</string>
+    <string name="settings_audio_body">Oxutma davranışı, audio çıxış, EQ/DSP, kitabxana skanı və sistem idarəetməsi parametrləri Audio Player mərhələləri ilə birlikdə aktivləşdiriləcək.</string>
+
+    <string name="settings_video_title">Video</string>
+    <string name="settings_video_desc">Video Player, ekran nisbəti, alt yazı və oxutma parametrləri.</string>
+    <string name="settings_video_body">Video dekoder, ekran kilidi, jestlər və oxutma parametrləri Video Player mərhələsində bu bölmədə təqdim olunacaq.</string>
+
+    <string name="settings_editor_title">Montaj</string>
+    <string name="settings_editor_desc">Montaj, vizualizasiya keyfiyyəti və video ixrac parametrləri.</string>
+    <string name="settings_editor_body">İxrac kodekləri, kadr tezliyi, bitreyt və vizualizasiya parametrləri Montaj mərhələsində burada idarə ediləcək.</string>
+
+    <string name="settings_about_title">Proqram haqqında</string>
+    <string name="settings_about_desc">Tətbiqin adı, versiyası və texniki identifikasiyası.</string>
+    <string name="settings_about_label_app">Proqram adı</string>
+    <string name="settings_about_label_package">Paket adı</string>
+    <string name="settings_about_label_version">Versiya</string>
+    <string name="settings_about_label_author">Müəllif</string>
+    <string name="settings_about_label_platform">Platforma</string>
+    <string name="settings_about_platform_value">Android (Kotlin • Jetpack Compose)</string>
+
+    <string name="settings_author_title">Müəllif</string>
+    <string name="settings_author_desc">Layihə müəllifi və əsas identifikasiya.</string>
+    <string name="settings_author_label">Müəllif</string>
+    <string name="settings_author_value">INFECSIA</string>
+    <string name="settings_author_note">Əlavə əlaqə və digər müəllif məlumatları təqdim edildikcə bu bölməyə daxil ediləcək.</string>
+
+    <string name="settings_license_title">Lisenziya (Experimental)</string>
+    <string name="settings_license_desc">Eksperimental lisenziya bölməsi (hazırda boşdur).</string>
+    <string name="settings_license_badge">Experimental</string>
+    <string name="settings_license_empty_note">Bu bölmə gələcək mərhələlər üçün saxlanılıb. Hazırda daxili məzmun və lisenziya mexanizmi boşdur.</string>
+
+    <!-- Architecture status labels -->
+    <string name="status_foundation_ready">Struktur hazırdır</string>
+    <string name="status_planned_stage">Növbəti mərhələ üçün saxlanılıb</string>
+    <string name="section_modules_label">Bölmənin əsas istiqamətləri</string>
+
+    <!-- Audio module scope summary -->
+    <string name="audio_scope_1">Lokal audio kitabxana və seçilmiş qovluqlardan fayl oxutma</string>
+    <string name="audio_scope_2">Now Playing, növbə idarəetməsi və fon playback xidməti</string>
+    <string name="audio_scope_3">Səs emalı (EQ/DSP), çıxış marşrutları və diaqnostika</string>
+
+    <!-- Video module scope summary -->
+    <string name="video_scope_1">Lokal video faylların siyahılanması və qovluq üzrə keçid</string>
+    <string name="video_scope_2">Ekran nisbəti, istiqamət və fasiləsiz oynatma nəzarəti</string>
+
+    <!-- Editor module scope summary -->
+    <string name="editor_scope_1">Audio-video kəsmə, birləşdirmə və qat idarəetməsi</string>
+    <string name="editor_scope_2">Vizualizasiyalardan video yaratma və nəticə ixracı</string>
+
+    <!-- Audio Phase 1: Library, Categories, Permissions & Scanner -->
+    <string name="audio_library_title">Audio Kitabxana</string>
+    <string name="audio_library_subtitle">Lokal musiqi, qovluqlar və oxutma</string>
+    <string name="audio_search_placeholder">Mahnı, ifaçı və ya albom axtar...</string>
+    <string name="audio_search_clear_cd">Axtarışı təmizlə</string>
+    <string name="audio_rescan">Yenidən skan et</string>
+    <string name="audio_add_folder">Qovluq əlavə et</string>
+    <string name="audio_remove_folder_cd">Qovluğu çıxar</string>
+    <string name="audio_scanning_progress">Skan edilir: %1$d fayl yoxlanıldı…</string>
+    <string name="audio_found_tracks_count">%1$d mahnı tapıldı</string>
+    <string name="audio_scan_errors_count">%1$d oxunmayan fayl</string>
+    <string name="audio_revoked_roots_warning">İcazəsi ləğv edilmiş qovluqlar: %1$s</string>
+
+    <string name="audio_perm_title">MediaStore Audio İcazəsi</string>
+    <string name="audio_perm_rationale">Cihazınızdakı musiqi fayllarını avtomatik tapmaq və kitabxanada göstərmək üçün audio fayllara oxuma icazəsi lazımdır. İstəsəniz icazə vermədən də yuxarıdan konkret qovluq (SAF) seçə bilərsiniz.</string>
+    <string name="audio_perm_grant_button">Audio icazəsi ver</string>
+
+    <string name="audio_cat_all_songs">Bütün mahnılar</string>
+    <string name="audio_cat_folders">Qovluqlar</string>
+    <string name="audio_cat_artists">İfaçılar</string>
+    <string name="audio_cat_albums">Albomlar</string>
+    <string name="audio_cat_album_artists">Albom ifaçıları</string>
+    <string name="audio_cat_genres">Janrlar</string>
+
+    <string name="audio_saf_roots_title">Seçilmiş qovluqlar (SAF)</string>
+    <string name="audio_saf_permission_lost">İcazə itirilib — yenidən seçin</string>
+    <string name="audio_empty_library_title">Kitabxanada mahnı tapılmadı</string>
+    <string name="audio_empty_library_desc">Audio icazəsi verin və ya "Qovluq əlavə et" düyməsi ilə musiqi qovluğu seçin.</string>
+    <string name="audio_empty_search_desc">Axtarış sorğusuna uyğun nəticə tapılmadı.</string>
+
+    <string name="audio_action_play_all">Hamısını oxut</string>
+    <string name="audio_action_play_next">Növbəti oxut</string>
+    <string name="audio_action_add_queue">Növbəyə əlavə et</string>
+    <string name="audio_action_more_cd">Mahnı əməliyyatları</string>
+    <string name="audio_open_queue">Növbə</string>
+    <string name="audio_open_now_playing">İndi oxudulur</string>
+
+    <!-- Queue screen -->
+    <string name="audio_queue_title">Oxutma Növbəsi</string>
+    <string name="audio_queue_subtitle">%1$d mahnı növbədədir</string>
+    <string name="audio_queue_empty_title">Növbə boşdur</string>
+    <string name="audio_queue_empty_desc">Kitabxanadan istənilən mahnını seçib oxudun və ya növbəyə əlavə edin.</string>
+    <string name="audio_queue_clear">Təmizlə</string>
+    <string name="audio_queue_multiselect">Seç</string>
+    <string name="audio_queue_delete_selected">Seçilənləri sil (%1$d)</string>
+    <string name="audio_queue_cancel_select">Ləğv et</string>
+    <string name="audio_queue_move_up_cd">Yuxarı qaldır</string>
+    <string name="audio_queue_move_down_cd">Aşağı endir</string>
+    <string name="audio_queue_remove_cd">Növbədən sil</string>
+    <string name="audio_queue_section_previous">Əvvəlkilər</string>
+    <string name="audio_queue_section_current">İndi oxudulur</string>
+    <string name="audio_queue_section_upcoming">Növbədəkilər</string>
+
+    <!-- Now Playing screen -->
+    <string name="audio_now_playing_title">İndi Oxudulur</string>
+    <string name="audio_now_playing_empty_title">Aktiv mahnı yoxdur</string>
+    <string name="audio_now_playing_empty_desc">Oxutmağa başlamaq üçün Audio kitabxanadan mahnı seçin.</string>
+    <string name="audio_play_cd">Oxut</string>
+    <string name="audio_pause_cd">Fasilə</string>
+    <string name="audio_stop_cd">Dayandır</string>
+    <string name="audio_next_cd">Növbəti mahnı</string>
+    <string name="audio_previous_cd">Əvvəlki mahnı</string>
+    <string name="audio_seek_forward_cd">10 saniyə irəli</string>
+    <string name="audio_seek_backward_cd">10 saniyə geri</string>
+    <string name="audio_shuffle_cd">Təsadüfi qarışdırma</string>
+    <string name="audio_repeat_cd">Təkrar rejimi</string>
+    <string name="audio_cover_art_cd">Albom üz qabığı</string>
+    <string name="audio_error_dismiss">Bağla</string>
+
+    <string name="audio_state_idle">Gözləmədə</string>
+    <string name="audio_state_buffering">Yüklənir</string>
+    <string name="audio_state_ready">Hazır</string>
+    <string name="audio_state_playing">Oxudulur</string>
+    <string name="audio_state_paused">Fasilədə</string>
+    <string name="audio_state_ended">Bitdi</string>
+    <string name="audio_state_error">Xəta</string>
+
+    <string name="audio_repeat_off">Təkrar: Bağlı</string>
+    <string name="audio_repeat_all">Təkrar: Hamısı</string>
+    <string name="audio_repeat_one">Təkrar: Tək</string>
+
+    <!-- Audio Phase 2: Categories, Collection, Search, Sort/Filter, Stats & Playlists -->
+    <string name="audio_cat_favorites">Favoritlər</string>
+    <string name="audio_cat_favorites_short">Favorit</string>
+    <string name="audio_cat_recently_played">Son oxudulanlar</string>
+    <string name="audio_cat_most_played">Ən çox oxudulanlar</string>
+    <string name="audio_cat_least_played">Ən az oxudulanlar</string>
+    <string name="audio_cat_never_played">Heç oxudulmayanlar</string>
+    <string name="audio_cat_recently_added">Son əlavə edilənlər</string>
+    <string name="audio_cat_history">Oxuma tarixçəsi</string>
+
+    <string name="audio_action_favorite_cd">Favoritə əlavə et və ya çıxar</string>
+    <string name="audio_action_add_favorite">Favoritə əlavə et</string>
+    <string name="audio_action_remove_favorite">Favoritdən çıxar</string>
+    <string name="audio_action_add_playlist">Playlistə əlavə et</string>
+    <string name="audio_action_track_info">Məlumat və Statistika</string>
+
+    <string name="audio_advanced_search_short">Ətraflı axtarış</string>
+    <string name="audio_search_screen_title">Ətraflı Audio Axtarışı</string>
+    <string name="audio_search_screen_subtitle">%1$d nəticə tapıldı</string>
+    <string name="audio_search_advanced_placeholder">Ad, ifaçı, albom, bəstəkar, janr, il və ya fayl adı...</string>
+    <string name="audio_search_fuzzy_label">Təxmini uyğunluq (Fuzzy)</string>
+    <string name="audio_search_fields_count">Sahələr (%1$d)</string>
+    <string name="audio_search_history_title">Son axtarışlar</string>
+
+    <string name="audio_sort_filter_cd">Sırala və filtr et</string>
+    <string name="audio_sort_filter_title">Sıralama və Filtrlər</string>
+    <string name="audio_sort_direction_label">İstiqamət</string>
+    <string name="audio_sort_asc">Artan (A-Z)</string>
+    <string name="audio_sort_desc">Azalan (Z-A)</string>
+    <string name="audio_sort_by_label">Sıralama meyarı</string>
+
+    <string name="audio_filters_label">Filtrlər</string>
+    <string name="audio_filters_active_count">Filtrlər (%1$d)</string>
+    <string name="audio_filter_all">Hamısı</string>
+    <string name="audio_filter_artist">İfaçı</string>
+    <string name="audio_filter_album">Albom</string>
+    <string name="audio_filter_genre">Janr</string>
+    <string name="audio_filter_min_year">Min. il</string>
+    <string name="audio_filter_max_year">Maks. il</string>
+    <string name="audio_filter_quality_label">Səs keyfiyyəti və Favorit</string>
+    <string name="audio_filter_format_label">Fayl formatı</string>
+    <string name="audio_filter_duration_label">Müddət</string>
+    <string name="audio_filter_playcount_label">Oxuma sayı</string>
+    <string name="audio_filter_added_label">Əlavə edilmə vaxtı</string>
+    <string name="audio_filter_reset">Sıfırla</string>
+    <string name="audio_apply">Tətbiq et</string>
+
+    <string name="audio_toggle_view_mode_cd">Siyahı / Şəbəkə görünüşünü dəyiş</string>
+    <string name="audio_multiselect_cd">Çoxlu seçim rejimi</string>
+    <string name="audio_selected_count">%1$d seçildi</string>
+    <string name="audio_select_all_cd">Hamısını seç</string>
+    <string name="audio_empty_category_desc">Bu bölmədə göstəriləcək mahnı tapılmadı.</string>
+    <string name="audio_rating_label">Lokal reytinq (0–5 ulduz)</string>
+    <string name="audio_play_count_pill">Oxudulub: %1$d</string>
+
+    <string name="audio_history_subtitle">%1$d dinləmə qeydi</string>
+    <string name="audio_stats_summary_title">Dinləmə Statistikası</string>
+    <string name="audio_stats_total_plays">Cəmi oxuma: %1$d</string>
+    <string name="audio_stats_total_time">Dinləmə vaxtı: %1$s</string>
+    <string name="audio_history_retention_label">Tarixçə saxlama müddəti</string>
+    <string name="audio_history_clear_btn">Tarixçəni təmizlə</string>
+    <string name="audio_stats_reset_btn">Statistikanı sıfırla</string>
+    <string name="audio_stats_reset_confirm">Bütün dinləmə tarixçəsi və mahnı statistikaları lokal bazadan silinəcək. Audio fayllara toxunulmayacaq. Davam edilsin?</string>
+    <string name="audio_history_empty_desc">Hələ heç bir dinləmə qeydi yoxdur.</string>
+
+    <string name="audio_playlists_title">Playlistlər</string>
+    <string name="audio_playlists_short">Playlist</string>
+    <string name="audio_playlists_subtitle">%1$d playlist • %2$d ağıllı</string>
+    <string name="audio_playlist_new_button">Yeni playlist</string>
+    <string name="audio_playlist_create_title">Yeni Playlist Yarat</string>
+    <string name="audio_playlist_pick_title">Playlist seç (%1$d mahnı)</string>
+    <string name="audio_playlist_choose_existing">Mövcud playlistdən seç</string>
+    <string name="audio_playlist_name_label">Playlist adı</string>
+    <string name="audio_playlist_desc_label">Təsvir (istəyə bağlı)</string>
+    <string name="audio_playlist_allow_duplicates">Təkrar mahnılara icazə ver</string>
+    <string name="audio_playlist_save_button">Saxla</string>
+    <string name="audio_playlist_delete_cd">Playlisti sil</string>
+    <string name="audio_playlist_edit_cd">Playlisti redaktə et</string>
+    <string name="audio_playlist_cover_cd">Playlist üz qabığı seç</string>
+    <string name="audio_playlist_add_tracks_cd">Playlistə mahnı əlavə et</string>
+    <string name="audio_playlist_search_placeholder">Playlist daxilində axtar...</string>
+    <string name="audio_playlist_restore_custom_order">Əllə sıralamaya qayıt</string>
+    <string name="audio_playlist_empty_desc">Hələ lokal playlist yaradılmayıb.</string>
+    <string name="audio_playlist_entry_unavailable">Fayl əlçatmazdır</string>
+    <string name="audio_playlist_unavailable_count">%1$d mahnı əlçatmazdır</string>
+    <string name="audio_playlist_relink_btn">Yenidən əlaqələndir</string>
+    <string name="audio_playlist_import_m3u">M3U / M3U8 İdxal</string>
+    <string name="audio_playlist_backup_btn">Qovluğa Yedəklə</string>
+    <string name="audio_playlist_import_result_title">M3U / M3U8 İdxal Hesabatı</string>
+    <string name="audio_playlist_import_result_body">\"%1$s\" playlisti (%2$d qeyd):\n• Tapıldı: %3$d\n• Yenidən əlaqələndirildi: %4$d\n• Əlçatmaz qaldı: %5$d</string>
+
+    <string name="audio_local_playlists_section">Lokal Playlistlər</string>
+    <string name="audio_smart_playlists_section">Ağıllı Playlistlər (Qayda əsaslı)</string>
+    <string name="audio_smart_playlist_new_btn">Yeni ağıllı</string>
+    <string name="audio_smart_playlist_empty_desc">Qayda əsaslı ağıllı playlist yaradın (FLAC, yüksək reytinq, ən çox oxudulanlar və s.).</string>
+    <string name="audio_smart_playlist_editor_title">Ağıllı Playlist Redaktoru</string>
+    <string name="audio_smart_presets_label">Hazır şablonlar</string>
+    <string name="audio_smart_combinator_label">Məntiqi birləşdirici</string>
+    <string name="audio_smart_rules_label">Qaydalar</string>
+    <string name="audio_smart_value_label">Dəyər</string>
+    <string name="audio_smart_add_rule">Qayda əlavə et</string>
+    <string name="audio_smart_limit_label">Nəticə limiti</string>
+
+    <!-- Audio Phase 3: Tag Editor, Cover Art, File Manager & Technical Info -->
+    <string name="audio_action_edit_tags">Tagları redaktə et</string>
+    <string name="audio_action_file_ops">Fayl əməliyyatları</string>
+    <string name="audio_action_batch_tags">Tag</string>
+    <string name="audio_open_file_manager">Fayl Meneceri</string>
+    <string name="audio_open_tag_audit">Tag Tarixçəsi</string>
+    <string name="audio_open_technical_info">Texniki məlumat</string>
+
+    <!-- Audio Phase 4: Equalizer & DSP Studio -->
+    <string name="audio_open_dsp_studio">EQ / DSP Studio</string>
+    <string name="audio_dsp_settings_title">Professional Equalizer &amp; DSP Engine</string>
+    <string name="audio_dsp_settings_desc">Real-time 64-bit Biquad DSP zənciri: Graphic EQ (10/15/20/31), Parametric EQ, Preamp/AGC, Tonal kontrol, Kanal balansı, Dinamika, Filtrlər, Avto-profillər və 15 zavod preseti.</string>
+    <string name="audio_dsp_settings_open_btn">DSP Studio-nu aç</string>
+
+    <!-- Audio Phase 5: Audiophile Engine, Hi-Res, USB DAC, Bit-Perfect & Path Inspector -->
+    <string name="audio_open_audiophile_output">Audiophile Output</string>
+    <string name="audio_open_path_inspector">Path Inspector</string>
+    <string name="audio_audiophile_settings_title">Audiophile Engine, USB DAC &amp; Bit-Perfect</string>
+    <string name="audio_audiophile_settings_desc">Avtomatik/manual çıxış seçimi, Hi-Res PCM, USB DAC profilləri, API 34+ AudioMixerAttributes, Windowed Sinc Resampler, TPDF Dither və 6 mərhələli Audio Path Inspector.</string>
+    <string name="audio_audiophile_settings_open_btn">Audiophile Output aç</string>
+    <string name="audio_path_inspector_open_btn">Audio Path Inspector aç</string>
+
+    <!-- Audio Phase 6: Advanced Audio Features -->
+    <string name="audio_advanced_modules_title">Qabaqcıl Audio Modullar</string>
+</resources>

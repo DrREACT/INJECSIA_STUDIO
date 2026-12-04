@@ -1,0 +1,6 @@
+{
+  "name": "INJECSIA PRO",
+  "description": "INJECSIA PRO — Android üçün audio, video və montaj imkanlarını birləşdirən media player tətbiqi (Müəllif: INFECSIA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
